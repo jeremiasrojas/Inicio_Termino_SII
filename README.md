@@ -1,11 +1,10 @@
-# Análisis de Variables Termino de Giro e Inscripción de Actividades SII 2005-2023
+# Análisis de Variables Termino de Giro, Primera Inscripción e Inscripción de Actividades SII 2005-2023
 
 Índice
 1.- Introducción
 2.- Estructura del Proyecto
 3.- Preguntas de Investigación
 4.- Conclusiones
-5.- Gráficos
 
 ## 1. Introducción
 Este proyecto tiene como objetivo analizar las variables asociados al Termino de Giro y Primera Inscripción de Actividades segun datos del SII, utilizando técnicas de ciencia de datos. Los datos provienen de (https://www.sii.cl/sobre_el_sii/estadisticas_inicio_de_actividades.html), disponible en el sitio oficial del gobierno, con información desde el año 2005 al 2023.
@@ -32,7 +31,7 @@ Gráficos: Se utilizan visualizaciones generadas con Matplotlib y Seaborn basada
 
 3.2 ¿Existe una mayor incidencia de casos en sectores de mayores o menores ingresos de la RM?
 
-3.3 ¿Qué género presentara correlación con el rubro en primera inscripción y termino de giro?
+3.3 ¿Género presenta correlación con el rubro en primera inscripción y termino de giro?
 
 
 ## 4. Conclusiones
@@ -61,13 +60,10 @@ A nivel país, los rubros que presentan mayor cantidad corresponden a:
 MULTIPLES RUBROS y COMERCIO AL POR MAYOR Y AL POR MENOR, donde los porcentajes de inscripción de actividades son muy superiores al porcentaje de termino de giro.
 
 Se analizo en la RM las siguientes comunas: Las Condes, Lo Barnechea, Santiago, Vitacura, Providencia, La Pintana, Cerro Navia, Lo Espejo, San Ramón, El Bosque.
-
-
 El rubro COMERCIO AL POR MAYOR Y AL POR MENOR fue el factor común predominante.
 
 Interpretación:
 Si bien la creación de empresa es mayor al termino, en el área de comercio resulta interesante plantear la duda si el comercio agrega valor para quienes crean estas empresas debido a que cierran en el periodo 2005-2023 un 44,49% (para el caso de Santiago).
-
 
 Pregunta 3.2 ¿Existe una mayor incidencia de casos en sectores de mayores o menores ingresos de la RM?
 Los datos entregan las cantidades de la Primera Inscripción en comunas de mayores y menores ingresos:
@@ -96,11 +92,9 @@ Cerro Navia      7689
 San Ramón        6020
 Lo Espejo        5408
 
-
 Según los resultados del análisis, si existe una mayor creación de empresas en el sector oriente, principalmente con persona juridica distinta a natural como ocurre en las comunas de menores ingresos. Llamativo es la comuna de San Ramón donde cerca del 78% cierra en el periodo 2005-2023.
 
-
-Pregunta 3.3 ¿Género presentara correlación con el rubro en primera inscripción y termino de giro?
+Pregunta 3.3 ¿Género presenta correlación con el rubro en primera inscripción y termino de giro?
 Se calcula utilizando Chi² y Cramer's V para PI y TG.
 
 Primera Inscripción

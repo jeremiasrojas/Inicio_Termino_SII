@@ -1,0 +1,38 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# === Entornos virtuales ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints/
+
+# === Logs / temporales ===
+*.log
+*.tmp
+*.bak
+
+# === Datos (ignora todo en Datos/, excepto ejemplos puntuales) ===
+Datos/**
+!Datos/README.md
+!Datos/muestra.csv
+
+# === Config local / claves ===
+.env
+*.secret
+*.key
+
+# === IDEs / Editores ===
+.vscode/
+.idea/
+
+# === Sistema operativo ===
+.DS_Store
+Thumbs.db
